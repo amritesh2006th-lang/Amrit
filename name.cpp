@@ -8,7 +8,8 @@ int main() {
     cout << "Enter your name: ";
     cin >> name;
 
-    cout << "Hello " << name;
+    cout << "Hello " <<endl;
+    cout <<"Hello collage";
 
     return 0;
 }
